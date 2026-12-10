@@ -30,7 +30,6 @@ jobs:
       - name: BoostSecurity Scanner
         uses: boostsecurityio/boostsec-scanner-github@v4
         with:
-          api_endpoint: https://api.boostsecurity.net
           api_token: ${{ secrets.BOOST_API_KEY }}
 ```
 

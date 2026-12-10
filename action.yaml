@@ -9,8 +9,8 @@ inputs:
     description: "Optional setting to enable offline mode"
     default: true
   api_endpoint:
-    description: "Boost API endpoint; defaults to the API key's region"
-    required: false
+    description: "Optional Boost API endpoint override; defaults to the API key's region"
+    default: ""
   api_token:
     description: "Boost API token"
     required: true
