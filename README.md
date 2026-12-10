@@ -46,7 +46,7 @@ Enable or disable boost uploading results to the boost api
 
 ### `api_endpoint` (Optional, string)
 
-Overrides the API endpoint url
+Overrides the API endpoint url. Defaults to the API key's region, or production for legacy keys.
 
 ### `api_token` (Required, string)
 

@@ -9,9 +9,8 @@ inputs:
     description: "Optional setting to enable offline mode"
     default: true
   api_endpoint:
-    description: "Boost API endpoint"
-    required: true
-    default: https://api.boostsecurity.io
+    description: "Boost API endpoint; defaults to the API key's region"
+    required: false
   api_token:
     description: "Boost API token"
     required: true
