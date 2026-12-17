@@ -30,7 +30,6 @@ jobs:
       - name: BoostSecurity Scanner
         uses: boostsecurityio/boostsec-scanner-github@v4
         with:
-          api_endpoint: https://api.boostsecurity.net
           api_token: ${{ secrets.BOOST_API_KEY }}
 ```
 
@@ -46,7 +45,7 @@ Enable or disable boost uploading results to the boost api
 
 ### `api_endpoint` (Optional, string)
 
-Overrides the API endpoint url
+Overrides the API endpoint url. Defaults to the API key's region, or production for legacy keys.
 
 ### `api_token` (Required, string)
 

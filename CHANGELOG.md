@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased - [Github](https://github.com/boostsecurityio/boostsec-scanner-github/compare/v4.0.6..HEAD)
 
+- Default `api_endpoint` to the API key's region instead of production
+
 ## v4.0.6 - 2023-02-10 - [Github](https://github.com/boostsecurityio/boostsec-scanner-github/compare/v4.0.5...v4.0.6)
 
 - Add scan\_path option
